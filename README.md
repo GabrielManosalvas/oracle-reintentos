@@ -6,4 +6,4 @@ Cada ejecución dura ~5,5 horas y se relanza sola; además hay un cron cada hora
 
 - Para pausarlo: **Actions → Reintentar servidor Oracle → ⋯ → Disable workflow**.
 - Las credenciales de Oracle viven en **Settings → Secrets and variables → Actions** y se borran al terminar.
-- `llave-ssh.pub` es la llave **pública** del servidor (no es secreta).
+- `llave-ssh.pub` es la llave **pública** del servidor.
